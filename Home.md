@@ -1,4 +1,4 @@
-# This is a C++ app for _Control the states of the computer_ on Windows System.
+# This is a C++ app for Control the states of the computer on Windows System.
 
 
 # Installation and Usage
